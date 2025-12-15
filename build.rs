@@ -249,6 +249,7 @@ fn write_pepegsit(sitter @ Sitter { lang, .. }: &Sitter) -> std::io::Result<()> 
             pub fn highlight() -> HighlightConfiguration {{
                 HighlightConfiguration::new(
                     language(),
+                    "{lang}",
                     {highlight},
                     {injection},
                     {locals},
