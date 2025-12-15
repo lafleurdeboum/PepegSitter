@@ -73,3 +73,6 @@
 [submodule "sitters/tree-sitter-markdown"]
 	path = sitters/tree-sitter-markdown
 	url = https://github.com/ikatyang/tree-sitter-markdown
+[submodule "sitters/tree-sitter-nix"]
+	path = sitters/tree-sitter-nix
+	url = https://github.com/nix-community/tree-sitter-nix
