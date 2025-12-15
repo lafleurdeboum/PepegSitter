@@ -76,3 +76,6 @@
 [submodule "sitters/tree-sitter-nix"]
 	path = sitters/tree-sitter-nix
 	url = https://github.com/nix-community/tree-sitter-nix
+[submodule "sitters/tree-sitter-nu"]
+	path = sitters/tree-sitter-nu
+	url = https://github.com/nushell/tree-sitter-nu
